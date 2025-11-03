@@ -96,7 +96,7 @@ export default function ModalVideo({
             <span className="text-sm font-medium leading-tight text-gray-300">
               Watch Demo
               <span className="text-gray-600"> - </span>
-              3:47
+              1:28
             </span>
           </span>
         </span>
@@ -119,12 +119,14 @@ export default function ModalVideo({
               className="aspect-video max-h-full w-full overflow-hidden rounded-2xl bg-black shadow-2xl duration-300 ease-out data-closed:scale-95 data-closed:opacity-0"
             >
               <video
-                ref={videoRef}
-                width={videoWidth}
-                height={videoHeight}
-                loop
-                controls
+              ref={videoRef}
+              width={videoWidth}
+              height={videoHeight}
+              loop
+              controls
+              autoPlay
               >
+
                 <source src={video} type="video/mp4" />
                 Your browser does not support the video tag.
               </video>

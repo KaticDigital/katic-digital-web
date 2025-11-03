@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import logo from "@/public/images/logo.svg";
+import logo from "@/public/images/katic-digital-logo.png";
 
 export default function Logo() {
   return (
@@ -9,3 +9,5 @@ export default function Logo() {
     </Link>
   );
 }
+
+

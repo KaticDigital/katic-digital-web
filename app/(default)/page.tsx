@@ -8,17 +8,37 @@ import Hero from "@/components/hero-home";
 import Workflows from "@/components/workflows";
 import Features from "@/components/features";
 import Testimonials from "@/components/testimonials";
-import Cta from "@/components/cta";
+import OurTeam from "@/components/our-team";
+import Contact from "@/components/contact";
 
 export default function Home() {
   return (
     <>
       <PageIllustration />
-      <Hero />
-      <Workflows />
-      <Features />
-      <Testimonials />
-      <Cta />
+
+      <section id="home">
+        <Hero />
+      </section>
+
+      <section id="services">
+        <Workflows />
+      </section>
+
+      <section id="about">
+        <Features />
+      </section>
+
+      <section id="team">
+        <OurTeam />
+      </section>
+
+      <section id="testimonials">
+        <Testimonials />
+      </section>
+
+      <section id="contact">
+        <Contact />
+      </section>
     </>
   );
 }
